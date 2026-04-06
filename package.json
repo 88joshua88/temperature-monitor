@@ -1,16 +1,23 @@
 {
-  "name": "weatherproject",
+  "name": "energex-world",
   "version": "1.0.0",
-  "description": "",
-  "main": "app.js",
+  "description": "Energex.world - Full Stack MERN Application",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server/server.js",
+    "server": "nodemon server/server.js",
+    "client": "npm start --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
   },
   "author": "joshua",
   "license": "ISC",
   "dependencies": {
-    "body-parser": "^1.20.1",
+    "concurrently": "^8.2.2",
+    "cors": "^2.8.5",
     "dotenv": "^16.0.3",
-    "express": "^4.18.2"
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
   }
 }
